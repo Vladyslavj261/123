@@ -8,3 +8,8 @@ def test(a, b):
 def jajco():
     for i in range(10):
         print("jajco")
+
+
+def main():
+    if 10 > 5:
+        jajco()
